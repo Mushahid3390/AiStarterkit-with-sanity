@@ -8,7 +8,7 @@ import MainMobileNav from './main-mobile-nav';
 import ThemeToggle from './theme-toggle';
 import { usePathname } from 'next/navigation';
 
-export default function Header() {
+export default  function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
 
@@ -23,7 +23,7 @@ export default function Header() {
           <div className="flex items-center">
             <Link href="/" className="flex items-end gap-2">
               <Image
-                src="/images/logo-black.svg"
+                src={"/images/logo-black.svg"}
                 className="block dark:hidden"
                 alt="AiStarterKit Logo"
                 width={180}
